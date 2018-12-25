@@ -1,0 +1,2 @@
+Welcome to the symphony-mt wiki!
+https://mp.weixin.qq.com/s?__biz=MzI5MTU5OTM1NQ==&mid=2247484962&idx=1&sn=fb0dc92bd5bdc3a2d2f65794c06895e0&chksm=ec0f60b6db78e9a0255492e42efaa0287a6f48c16ea10fa865867db20bb2f50a2c2253543c3d&scene=0&xtrack=1#rd
